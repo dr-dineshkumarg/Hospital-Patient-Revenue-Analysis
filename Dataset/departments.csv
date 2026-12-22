@@ -1,0 +1,13 @@
+department_id,department_name,location
+1,Emergency,Building A
+2,Cardiology,Building B
+3,Neurology,Building B
+4,Orthopedics,Building C
+5,Pediatrics,Building A
+6,Oncology,Building D
+7,Dermatology,Building C
+8,General Medicine,Building A
+9,Gastroenterology,Building D
+10,Pulmonology,Building B
+11,Urology,Building C
+12,Gynecology,Building D
